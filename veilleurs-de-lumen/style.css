@@ -1,0 +1,43 @@
+/* Le site public des Veilleurs de Lumen : la nuit de l'app, le papier crème pour lire. */
+/* Andika, la police de l'app (licence SIL OFL, copiée avec sa licence par tools/build_site.py). */
+@font-face { font-family: "Andika"; src: url("fonts/Andika-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Andika"; src: url("fonts/Andika-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+:root {
+  --night: #0E1033; --night-light: #2A2463; --gold: #F5C14B; --gold-soft: #F8DC97;
+  --cream: #FFF7E6; --paper-edge: #E9D9B8; --ink: #2B2540; --ink-soft: #6B6385; --mist: #B9BEE8;
+}
+* { box-sizing: border-box; }
+html {
+  min-height: 100%; color: var(--ink);
+  background: var(--night-light) linear-gradient(var(--night), var(--night-light)) no-repeat;
+}
+body {
+  margin: 0 auto; max-width: 52rem; padding: 0 1rem 2rem;
+  font: 1.08rem/1.6 "Andika", "Segoe UI", system-ui, sans-serif;
+}
+header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding: 1.2rem 0; }
+.brand { display: flex; gap: .7rem; align-items: center; color: var(--cream); font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.brand img { border-radius: 22%; }
+nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+nav a { color: var(--mist); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--gold-soft); }
+nav a[aria-current] { text-decoration: underline; text-underline-offset: .3em; }
+main {
+  background: var(--cream); border: 1px solid var(--paper-edge); border-radius: 1.2rem;
+  padding: clamp(1.2rem, 4vw, 2.6rem); box-shadow: 0 1rem 3rem rgb(0 0 0 / .35);
+}
+h1 { margin-top: 0; line-height: 1.25; }
+h2 { margin: 1.8rem 0 .5rem; color: var(--night-light); font-size: 1.2rem; }
+a { color: #7A3FA0; }
+ul { padding-left: 1.3rem; }
+li { margin: .25rem 0; }
+li::marker { color: var(--gold); }
+.feature { display: block; width: 100%; height: auto; border-radius: .8rem; margin-bottom: 1.2rem; }
+.lead { font-size: 1.25rem; font-weight: 700; margin: 0 0 .3rem; }
+.soon { display: inline-block; margin: 0 0 .6rem; padding: .2rem .8rem; border-radius: 1rem; background: var(--night); color: var(--gold-soft); font-size: .95rem; }
+footer { color: var(--mist); text-align: center; padding: 1.5rem 0 0; font-size: .95rem; }
+footer a { color: var(--gold-soft); }
+/* Page de l'éditeur (racine du site) : une carte par application. */
+.app { display: flex; gap: 1.2rem; align-items: center; padding: 1rem; border: 1px solid var(--paper-edge); border-radius: 1rem; color: var(--ink); text-decoration: none; background: #fff; }
+.app:hover { border-color: var(--gold); }
+.app img { border-radius: 22%; flex: none; }
