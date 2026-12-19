@@ -1,4 +1,4 @@
-/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages) : fond pastel, trait sombre arrondi façon livre de coloriage. */
+/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Zébulo CP) : fond pastel, trait sombre arrondi façon livre de coloriage. */
 :root {
   --ink: #3E2F40; --ink-soft: #6E5C70; --paper: #FFF8F0; --edge: #3E2F40;
   --pink: #FF9EB5; --pink-soft: #FFE3EA; --lilac: #D9CCFF; --sky: #CDEBFF; --butter: #FFE7A8; --mint: #C8EEDB;
@@ -9,6 +9,8 @@ body.ouaf-and-co { --lilac: #CDEBFF; --butter: #DFF5D0; }
 body.festin-des-nuages { --lilac: #CDEBFF; --pink-soft: #FFF1D6; --butter: #FFE3C2; }
 html:has(body.ouaf-and-co) { background-image: linear-gradient(160deg, #CDEBFF, #FFE3EA 55%, #DFF5D0); }
 html:has(body.festin-des-nuages) { background-image: linear-gradient(160deg, #CDEBFF, #FFF1D6 55%, #FFE3C2); }
+body.zebulo-cp { --ink: #4A3348; --edge: #4A3348; --pink: #F7B4C9; }
+html:has(body.zebulo-cp) { background-image: linear-gradient(160deg, #D9CDF2, #FFF1DC 55%, #B6E8D0); }
 body { margin: 0 auto; max-width: 52rem; padding: 0 1rem 2rem; font: 1.08rem/1.6 "Nunito", "Segoe UI", system-ui, sans-serif; }
 header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding: 1.2rem 0; }
 .brand { display: flex; gap: .7rem; align-items: center; color: var(--ink); font-weight: 800; font-size: 1.25rem; text-decoration: none; }
@@ -22,6 +24,7 @@ h1 { margin-top: 0; line-height: 1.25; }
 h2 { margin: 1.8rem 0 .5rem; font-size: 1.25rem; }
 h2::before { content: "🐾 "; font-size: .9em; }
 .festin-des-nuages h2::before { content: "☁️ "; }
+.zebulo-cp h2::before { content: "⭐ "; }
 a { color: #B0447A; }
 ul, ol { padding-left: 1.4rem; }
 li { margin: .25rem 0; }
