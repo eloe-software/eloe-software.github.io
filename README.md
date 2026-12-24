@@ -5,3 +5,9 @@ Site public des applications d'ELOE SOFTWARE (Eloe Consulting) : https://eloe-so
 Généré depuis le dépôt de chaque application (pour Les Veilleurs de Lumen : `tools/build_site.py`) : ne pas modifier les pages à la main.
 
 Les pages des jeux cosy (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`, `zebulo-cp/`, `zebulo-contes/`, feuille de style commune `jeux-cosy.css`) sont écrites à la main dans ce dépôt.
+
+## Référencement
+
+Chaque page a son titre, sa description, son adresse canonique et, si elle existe en deux langues, les liens `hreflang`. Une nouvelle page : reprendre ces balises d'une page voisine et ajouter son adresse dans `sitemap.xml`.
+
+Les pages des Veilleurs de Lumen ont reçu ces balises ici : les reporter dans `tools/build_site.py` avant de les régénérer, sinon elles seront perdues.
