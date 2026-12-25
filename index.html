@@ -19,7 +19,18 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Eloe Software", "url": "https://eloe-software.github.io/"}, {"@type": "Organization", "name": "Eloe Software", "legalName": "Eloe Consulting", "url": "https://eloe-software.github.io/", "logo": "https://eloe-software.github.io/logo-symbole.svg", "email": "contact@eloe-consulting.net"}]}</script>
 <link rel="icon" href="logo-symbole.svg" type="image/svg+xml">
 <link rel="stylesheet" href="veilleurs-de-lumen/style.css">
-<style>.app + .app { margin-top: 1rem; }</style>
+<style>
+.app + .app { margin-top: 1rem; }
+.groupe { margin-top: 1.4rem; }
+.groupe summary { display: flex; align-items: center; gap: .7rem; padding: .5rem .2rem; cursor: pointer; list-style: none; border-radius: .6rem; }
+.groupe summary::-webkit-details-marker { display: none; }
+.groupe summary::before { content: ""; flex: none; width: .55rem; height: .55rem; margin: 0 .2rem; border: solid var(--night-light); border-width: 0 3px 3px 0; transform: rotate(-45deg); transition: transform .15s; }
+.groupe[open] summary::before { transform: rotate(45deg); }
+.groupe summary:hover h2 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .3em; }
+.groupe summary:focus-visible { outline: 3px solid var(--gold); }
+.groupe h2 { margin: 0; font-size: 1.35rem; }
+.groupe .app:first-of-type { margin-top: .5rem; }
+</style>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="logo.svg" alt="Eloe Software" width="200" height="91"></a><nav><a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">Contact</a><a lang="en" hreflang="en" href="en.html">English</a></nav></header>
@@ -27,10 +38,8 @@
 <h1>Des applications pour grandir</h1>
 <p>ELOE SOFTWARE publie des applications pour les enfants et leurs parents : sans publicité, sans collecte de données.
 <span lang="en">Apps for children and their parents: no ads, no data collection.</span></p>
-<a class="app" href="veilleurs-de-lumen/">
-  <img src="veilleurs-de-lumen/icon.png" alt="" width="96" height="96">
-  <span><strong>Les Veilleurs de Lumen</strong> <span lang="en">(The Keepers of Lumen)</span><br>Histoires du soir pour apprendre à lire : des sons aux syllabes puis aux phrases</span>
-</a>
+<details class="groupe" open>
+<summary><h2>Éducatif</h2></summary>
 <a class="app" href="zebulo-cp/">
   <img src="zebulo-cp/icon.png?v=4" alt="" width="96" height="96">
   <span><strong>Zébulo CP</strong><br>Toute l'année de CP en jouant, avec Zébulo le zèbre</span>
@@ -39,6 +48,13 @@
   <img src="zebulo-contes/icon.png?v=2" alt="" width="96" height="96">
   <span><strong>Zébulo Contes</strong><br>Des contes où ton enfant est le héros</span>
 </a>
+<a class="app" href="veilleurs-de-lumen/">
+  <img src="veilleurs-de-lumen/icon.png" alt="" width="96" height="96">
+  <span><strong>Les Veilleurs de Lumen</strong> <span lang="en">(The Keepers of Lumen)</span><br>Histoires du soir pour apprendre à lire : des sons aux syllabes puis aux phrases</span>
+</a>
+</details>
+<details class="groupe" open>
+<summary><h2>Idle / Cosy</h2></summary>
 <a class="app" href="ronron-and-co/">
   <img src="ronron-and-co/icon.png?v=2" alt="" width="96" height="96">
   <span><strong>Ronron &amp; Co</strong><br>Un jeu idle tout doux avec des chats, pour petits et grands</span>
@@ -55,6 +71,7 @@
   <img src="taste-of-time/icon.png" alt="" width="96" height="96">
   <span><strong>Taste of Time</strong><br>Un restaurant à travers le temps, de la grotte préhistorique à la cantine spatiale</span>
 </a>
+</details>
 </main>
 <footer>Eloe Consulting · <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a></footer>
 </body>
