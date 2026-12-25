@@ -10,4 +10,6 @@ Les pages des jeux cosy (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`,
 
 Chaque page a son titre, sa description, son adresse canonique et, si elle existe en deux langues, les liens `hreflang`. Une nouvelle page : reprendre ces balises d'une page voisine et ajouter son adresse dans `sitemap.xml`.
 
+`googlec21803ca8bdb6e43.html` prouve à Google Search Console que le site est à nous : ne pas le supprimer.
+
 Les pages des Veilleurs de Lumen ont reçu ces balises ici : les reporter dans `tools/build_site.py` avant de les régénérer, sinon elles seront perdues.
