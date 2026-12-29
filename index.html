@@ -29,7 +29,14 @@
 .groupe summary:hover h2 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .3em; }
 .groupe summary:focus-visible { outline: 3px solid var(--gold); }
 .groupe h2 { margin: 0; font-size: 1.35rem; }
-.groupe .app:first-of-type { margin-top: .5rem; }
+.groupe summary + .app { margin-top: .5rem; }
+div.app { position: relative; }
+div.app .titre { color: inherit; text-decoration: none; }
+div.app .titre::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
+div.app .titre:focus-visible { outline: none; }
+div.app .titre:focus-visible::after { outline: 3px solid var(--gold); }
+.store { position: relative; z-index: 1; display: inline-block; margin-top: .5rem; padding: .45rem 1rem; border-radius: 1.2rem; background: var(--night); color: var(--gold-soft); font-size: .95rem; font-weight: 700; line-height: 1.3; text-decoration: none; }
+.store:hover, .store:focus-visible { background: var(--night-light); outline: 2px solid var(--gold); }
 </style>
 </head>
 <body>
@@ -39,14 +46,14 @@
 <p>ELOE SOFTWARE publie des applications pour les enfants et leurs parents : sans publicité, sans collecte de données.</p>
 <details class="groupe" open>
 <summary><h2>Éducatif</h2></summary>
-<a class="app" href="zebulo-cp/">
+<div class="app">
   <img src="zebulo-cp/icon.png?v=4" alt="" width="96" height="96">
-  <span><strong>Zébulo CP</strong><br>Toute l'année de CP en jouant, avec Zébulo le zèbre</span>
-</a>
-<a class="app" href="zebulo-contes/">
+  <span><a class="titre" href="zebulo-cp/"><strong>Zébulo CP</strong></a><br>Toute l'année de CP en jouant, avec Zébulo le zèbre<br><a class="store" href="https://play.google.com/store/apps/details?id=com.eloesoftware.zebulocp&amp;hl=fr" aria-label="Zébulo CP sur Google Play">Sur Google Play</a></span>
+</div>
+<div class="app">
   <img src="zebulo-contes/icon.png?v=3" alt="" width="96" height="96">
-  <span><strong>Zébulo Contes</strong><br>Des contes où ton enfant est le héros</span>
-</a>
+  <span><a class="titre" href="zebulo-contes/"><strong>Zébulo Contes</strong></a><br>Des contes où ton enfant est le héros<br><a class="store" href="https://play.google.com/store/apps/details?id=com.eloesoftware.zebulocontes&amp;hl=fr" aria-label="Zébulo Contes sur Google Play">Sur Google Play</a></span>
+</div>
 <a class="app" href="lis-moi-la-lune/">
   <img src="lis-moi-la-lune/icon.png" alt="" width="96" height="96">
   <span><strong>Lis-moi la lune</strong><br>Histoires du soir pour apprendre à lire : des sons aux syllabes puis aux phrases</span>
@@ -54,14 +61,14 @@
 </details>
 <details class="groupe" open>
 <summary><h2>Idle / Cosy</h2></summary>
-<a class="app" href="ronron-and-co/">
+<div class="app">
   <img src="ronron-and-co/icon.png?v=2" alt="" width="96" height="96">
-  <span><strong>Ronron &amp; Co</strong><br>Un jeu idle tout doux avec des chats, pour petits et grands</span>
-</a>
-<a class="app" href="ouaf-and-co/">
+  <span><a class="titre" href="ronron-and-co/"><strong>Ronron &amp; Co</strong></a><br>Un jeu idle tout doux avec des chats, pour petits et grands<br><a class="store" href="https://play.google.com/store/apps/details?id=com.eloesoftware.ronronco&amp;hl=fr" aria-label="Ronron &amp; Co sur Google Play">Sur Google Play</a></span>
+</div>
+<div class="app">
   <img src="ouaf-and-co/icon.png?v=2" alt="" width="96" height="96">
-  <span><strong>Ouaf &amp; Co</strong><br>Un jeu idle tout doux avec des chiens, pour petits et grands</span>
-</a>
+  <span><a class="titre" href="ouaf-and-co/"><strong>Ouaf &amp; Co</strong></a><br>Un jeu idle tout doux avec des chiens, pour petits et grands<br><a class="store" href="https://play.google.com/store/apps/details?id=com.eloesoftware.ouafco&amp;hl=fr" aria-label="Ouaf &amp; Co sur Google Play">Sur Google Play</a></span>
+</div>
 <a class="app" href="festin-des-nuages/">
   <img src="festin-des-nuages/icon.png?v=2" alt="" width="96" height="96">
   <span><strong>Le Festin des Nuages</strong><br>Un buffet sur des îles flottantes, tenu par de petits animaux cuisiniers</span>
