@@ -37,6 +37,8 @@ div.app .titre:focus-visible { outline: none; }
 div.app .titre:focus-visible::after { outline: 3px solid var(--gold); }
 .store { position: relative; z-index: 1; display: inline-block; margin-top: .5rem; padding: .45rem 1rem; border-radius: 1.2rem; background: var(--night); color: var(--gold-soft); font-size: .95rem; font-weight: 700; line-height: 1.3; text-decoration: none; }
 .store:hover, .store:focus-visible { background: var(--night-light); outline: 2px solid var(--gold); }
+div.app .soon { margin: .5rem 0 0; padding: .4rem 1rem; border-radius: 1.2rem; background: var(--paper-edge); color: var(--ink); font-weight: 700; line-height: 1.3; }
+.groupe .note { margin: 0 0 .7rem; padding: 0 .2rem; }
 </style>
 </head>
 <body>
@@ -84,6 +86,14 @@ div.app .titre:focus-visible::after { outline: 3px solid var(--gold); }
   <img src="taste-of-time/icon.png?v=2" alt="" width="96" height="96">
   <span><strong>Taste of Time</strong><br>Un restaurant à travers le temps, de la grotte préhistorique à la cantine spatiale</span>
 </a>
+</details>
+<details class="groupe" open>
+<summary><h2>Pour adultes</h2></summary>
+<p class="note">Ces histoires ne sont pas destinées aux enfants.</p>
+<div class="app">
+  <img src="plume-et-destin/icon.png" alt="" width="96" height="96">
+  <span><a class="titre" href="plume-et-destin/"><strong>Plume &amp; Destin</strong></a><br>Des histoires dont vous êtes le héros : thriller, romance, science-fiction, heroic fantasy, horreur, féerique<br><span class="soon">Bientôt sur Google Play</span></span>
+</div>
 </details>
 </main>
 <footer>Eloe Consulting · <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a> · <a href="https://www.youtube.com/@EloeSoftware" aria-label="Eloe Software sur YouTube"><img src="youtube.svg" alt="" width="34" height="24" style="vertical-align:middle"></a></footer>
