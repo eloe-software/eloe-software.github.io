@@ -1,4 +1,4 @@
-/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes) : fond pastel, trait sombre arrondi façon livre de coloriage. */
+/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes, Mission Dodo) : fond pastel, trait sombre arrondi façon livre de coloriage. */
 :root {
   --ink: #3E2F40; --ink-soft: #6E5C70; --paper: #FFF8F0; --edge: #3E2F40;
   --pink: #FF9EB5; --pink-soft: #FFE3EA; --lilac: #D9CCFF; --sky: #CDEBFF; --butter: #FFE7A8; --mint: #C8EEDB;
@@ -29,6 +29,7 @@ h2::before { content: "🐾 "; font-size: .9em; }
 .festin-des-nuages h2::before { content: "☁️ "; }
 .taste-of-time h2::before { content: "⏳ "; }
 .zebulo-cp h2::before { content: "⭐ "; }
+.mission-dodo h2::before { content: "🚀 "; }
 .zebulo-contes h2::before { content: "📖 "; }
 a { color: #B0447A; }
 ul, ol { padding-left: 1.4rem; }
