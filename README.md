@@ -4,7 +4,7 @@ Site public des applications d'ELOE SOFTWARE (Eloe Consulting) : https://eloe-so
 
 Généré depuis le dépôt de chaque application (pour Lis-moi la lune : `tools/build_site.py`) : ne pas modifier les pages à la main.
 
-Les pages des jeux cosy (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`, `taste-of-time/`, `zebulo-cp/`, `zebulo-contes/`, `mission-dodo/`, feuille de style commune `jeux-cosy.css`) sont écrites à la main dans ce dépôt.
+Les pages des jeux cosy (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`, `taste-of-time/`, `zebulo-cp/`, `zebulo-contes/`, `mission-dodo/`, `plume-et-destin/`, feuille de style commune `jeux-cosy.css`) sont écrites à la main dans ce dépôt.
 
 ## Référencement
 
