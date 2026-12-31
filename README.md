@@ -12,6 +12,6 @@ Chaque page a son titre, sa description, son adresse canonique et, si elle exist
 
 `googlec21803ca8bdb6e43.html` prouve à Google Search Console que le site est à nous : ne pas le supprimer.
 
-Les pages de Lis-moi la lune ont reçu ces balises ici : les reporter dans `tools/build_site.py` avant de les régénérer, sinon elles seront perdues.
+Les pages de Lis-moi la lune ont reçu ces balises et le lien Google Play ici : les reporter dans `tools/build_site.py` avant de les régénérer, sinon ils seront perdus.
 
 `veilleurs-de-lumen/` ne contient que des redirections vers `lis-moi-la-lune/` (ancien nom de l'app) : les versions 2 à 8 de l'app y renvoient, ne pas le supprimer.
