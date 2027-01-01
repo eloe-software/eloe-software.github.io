@@ -271,20 +271,3 @@ window.goatcounter = {endpoint: 'https://eloe-software.goatcounter.com/count'}
 				goatcounter.bind_events()
 		})
 })();
-
-// Nombre total de visites du site, affiché en pied de page (rien si GoatCounter ne répond pas).
-// Demande l'option « Allow adding visitor counts on your website » dans les réglages de GoatCounter.
-;(function() {
-	var pied = document.querySelector('footer')
-	if (!pied || !window.fetch) return
-	fetch(goatcounter.endpoint.replace(/count$/, 'counter/TOTAL.json'))
-		.then(function(r) { return r.ok ? r.json() : null })
-		.then(function(d) {
-			var n = d ? parseInt(String(d.count).replace(/\D/g, ''), 10) : 0
-			if (!n) return
-			var fr = document.documentElement.lang !== 'en', p = document.createElement('p')
-			p.textContent = n.toLocaleString(fr ? 'fr-FR' : 'en-GB') + (fr ? (n > 1 ? ' visites sur le site' : ' visite sur le site') : (n > 1 ? ' visits to this site' : ' visit to this site'))
-			pied.appendChild(p)
-		})
-		.catch(function() {})
-})()

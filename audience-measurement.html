@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Website visit counter : Eloe Software</title>
+<title>Website visits : Eloe Software</title>
 <meta name="description" content="How the Eloe Software website counts visits: no cookies, no ads, no tracking of visitors.">
 <link rel="canonical" href="https://eloe-software.github.io/audience-measurement.html">
 <link rel="alternate" hreflang="fr" href="https://eloe-software.github.io/mesure-audience.html">
@@ -14,8 +14,9 @@
 <body>
 <header><a class="brand" href="en.html"><img src="logo-encre.svg" alt="Eloe Software" width="200" height="91"></a><nav><a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">Contact</a><a href="https://www.youtube.com/@EloeSoftwareEN" aria-label="Eloe Software on YouTube"><img src="youtube.svg" alt="" width="34" height="24" style="vertical-align:middle"></a><a lang="fr" hreflang="fr" href="mesure-audience.html">Français</a></nav></header>
 <main class="texte">
-<h1>Website visit counter</h1>
-<p><em>Last updated: 1 January 2027</em></p>
+<h1>Website visits</h1>
+<p class="compte" role="status"><strong id="nombre"></strong> <span id="legende"></span></p>
+<p>Someone who comes back another day is counted again. The number is updated every few hours.</p>
 <p>This page is about the website eloe-software.github.io, not our apps. Each app has its own privacy policy, and this counter is not in them.</p>
 <h2>In short</h2>
 <p>We count visits to the website to see which pages are useful. No cookies are set, there are no ads, and we cannot tell who you are.</p>
@@ -30,8 +31,10 @@
 <p>This choice is kept in this browser, on this device.</p>
 <h2>Contact</h2>
 <p>For any question: <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a>. You can also contact the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en">cnil.fr</a>).</p>
+<p><em>Last updated: 1 January 2027</em></p>
 </main>
 <footer>Eloe Consulting · <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a></footer>
+<script src="visites.js" defer></script>
 <script>
 (function () {
   var bouton = document.getElementById('choix'), etat = document.getElementById('etat')

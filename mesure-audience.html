@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mesure d'audience du site : Eloe Software</title>
+<title>Visites du site : Eloe Software</title>
 <meta name="description" content="Comment le site d'Eloe Software compte ses visites : sans cookie, sans publicité, sans suivre les visiteurs.">
 <link rel="canonical" href="https://eloe-software.github.io/mesure-audience.html">
 <link rel="alternate" hreflang="fr" href="https://eloe-software.github.io/mesure-audience.html">
@@ -14,8 +14,9 @@
 <body>
 <header><a class="brand" href="./"><img src="logo-encre.svg" alt="Eloe Software" width="200" height="91"></a><nav><a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">Contact</a><a href="https://www.youtube.com/@EloeSoftware" aria-label="Eloe Software sur YouTube"><img src="youtube.svg" alt="" width="34" height="24" style="vertical-align:middle"></a><a lang="en" hreflang="en" href="audience-measurement.html">English</a></nav></header>
 <main class="texte">
-<h1>Mesure d'audience du site</h1>
-<p><em>Dernière mise à jour : 1er janvier 2027</em></p>
+<h1>Visites du site</h1>
+<p class="compte" role="status"><strong id="nombre"></strong> <span id="legende"></span></p>
+<p>Une personne qui revient un autre jour est comptée à nouveau. Le nombre est mis à jour toutes les quelques heures.</p>
 <p>Cette page concerne le site eloe-software.github.io, pas nos applications. Chaque application a sa propre politique de confidentialité, et ce compteur n'y est pas présent.</p>
 <h2>En résumé</h2>
 <p>Nous comptons les visites du site pour savoir quelles pages sont utiles. Aucun cookie n'est déposé, il n'y a pas de publicité, et nous ne pouvons pas savoir qui vous êtes.</p>
@@ -30,8 +31,10 @@
 <p>Ce choix est gardé dans ce navigateur, sur cet appareil.</p>
 <h2>Contact</h2>
 <p>Pour toute question : <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a>. Vous pouvez aussi vous adresser à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p><em>Dernière mise à jour : 1er janvier 2027</em></p>
 </main>
 <footer>Eloe Consulting · <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a></footer>
+<script src="visites.js" defer></script>
 <script>
 (function () {
   var bouton = document.getElementById('choix'), etat = document.getElementById('etat')
