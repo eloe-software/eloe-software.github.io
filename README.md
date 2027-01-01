@@ -2,7 +2,7 @@
 
 Site public des applications d'ELOE SOFTWARE (Eloe Consulting) : https://eloe-software.github.io
 
-Toutes les pages sont écrites à la main dans ce dépôt (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`, `taste-of-time/`, `zebulo-cp/`, `zebulo-contes/`, `mission-dodo/`, `plume-et-destin/`, `lis-moi-la-lune/`, feuille de style commune `jeux-cosy.css`).
+Toutes les pages sont écrites à la main dans ce dépôt (`ronron-and-co/`, `ouaf-and-co/`, `festin-des-nuages/`, `taste-of-time/`, `zebulo-cp/`, `zebulo-contes/`, `mission-dodo/`, `boite-a-idees/`, `plume-et-destin/`, `lis-moi-la-lune/`, feuille de style commune `jeux-cosy.css`).
 
 Page d'une application, dans cet ordre : retour à l'accueil et langue, icône et nom, l'essentiel en quelques mots (`.infos`), bouton Google Play, captures (`.shots`, agrandies par `captures.js`), texte, bouton à nouveau, autres applications. Une nouvelle application : l'ajouter à l'accueil et dans la liste « Nos autres applications » de chaque page. Plume & Destin, pour adultes, n'est pas proposée depuis les pages des applications pour enfants.
 

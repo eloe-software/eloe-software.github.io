@@ -1,4 +1,4 @@
-/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes, Lis-moi la lune, Mission Dodo, Plume & Destin) : fond pastel, trait sombre arrondi façon livre de coloriage. */
+/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes, Lis-moi la lune, Mission Dodo, Boîte à idées, Plume & Destin) : fond pastel, trait sombre arrondi façon livre de coloriage. */
 /* Nunito (licence SIL OFL, fonts/Nunito-LICENSE.txt), hébergée ici pour ne rien demander à un autre site. */
 @font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
 /* --dehors : couleur du texte posé sur le fond, hors du cadre. */
@@ -16,6 +16,8 @@ body.taste-of-time { --ink: #3A302D; --edge: #3A302D; --ink-soft: #6B5A50; --pin
 html:has(body.taste-of-time) { background-image: linear-gradient(160deg, #FFD9A0, #FFF1D6 55%, #BFE6F2); }
 body.zebulo-cp, body.zebulo-contes { --ink: #4A3348; --edge: #4A3348; --pink: #F7B4C9; }
 html:has(body.zebulo-cp), html:has(body.zebulo-contes) { background-image: linear-gradient(160deg, #D9CDF2, #FFF1DC 55%, #B6E8D0); }
+body.boite-a-idees { --ink: #4A3348; --edge: #4A3348; --pink: #F7B4C9; }
+html:has(body.boite-a-idees) { background-image: linear-gradient(160deg, #D9CDF2, #FFF1DC 55%, #FFE08F); }
 body.plume-et-destin { --ink: #10292F; --edge: #10292F; --ink-soft: #48626A; --pink: #FF6B4A; --mint: #FFD9CC; }
 html:has(body.plume-et-destin) { background-image: linear-gradient(160deg, #A9C6CC, #E9EEEA 55%, #FFD2C2); }
 body.lis-moi-la-lune { --ink: #2B2540; --edge: #2A2463; --ink-soft: #6B6385; --pink: #F5C14B; --mint: #FBE9BD; --dehors: #FFF7E6; }
@@ -36,6 +38,7 @@ h2::before { content: "🐾 "; font-size: .9em; }
 .taste-of-time h2::before { content: "⏳ "; }
 .zebulo-cp h2::before { content: "⭐ "; }
 .mission-dodo h2::before { content: "🚀 "; }
+.boite-a-idees h2::before { content: "💡 "; }
 .zebulo-contes h2::before { content: "📖 "; }
 .lis-moi-la-lune h2::before { content: "🌙 "; }
 .plume-et-destin h2::before { content: "🪶 "; }
