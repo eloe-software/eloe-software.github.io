@@ -17,3 +17,7 @@ Chaque page a son titre, sa description, son adresse canonique et, si elle exist
 Ne plus lancer `tools/build_site.py` du dépôt de Lis-moi la lune vers ce site : il remplacerait ses pages et l'accueil par d'anciennes versions.
 
 `veilleurs-de-lumen/` ne contient que des redirections vers `lis-moi-la-lune/` (ancien nom de l'app) : les versions 2 à 8 de l'app y renvoient, ne pas le supprimer.
+
+## Compteur de visites
+
+`compteur.js` compte les visites avec GoatCounter, sans cookie. Chaque nouvelle page d'application doit l'appeler avant `</body>` et avoir, en pied de page, le lien vers `mesure-audience.html` (ou `audience-measurement.html`). Il n'est volontairement pas sur les politiques de confidentialité, que les applications ouvrent.

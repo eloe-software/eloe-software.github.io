@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website visit counter : Eloe Software</title>
+<meta name="description" content="How the Eloe Software website counts visits: no cookies, no ads, no tracking of visitors.">
+<link rel="canonical" href="https://eloe-software.github.io/audience-measurement.html">
+<link rel="alternate" hreflang="fr" href="https://eloe-software.github.io/mesure-audience.html">
+<link rel="alternate" hreflang="en" href="https://eloe-software.github.io/audience-measurement.html">
+<link rel="icon" href="logo-symbole.svg" type="image/svg+xml">
+<link rel="stylesheet" href="accueil.css">
+</head>
+<body>
+<header><a class="brand" href="en.html"><img src="logo-encre.svg" alt="Eloe Software" width="200" height="91"></a><nav><a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">Contact</a><a href="https://www.youtube.com/@EloeSoftwareEN" aria-label="Eloe Software on YouTube"><img src="youtube.svg" alt="" width="34" height="24" style="vertical-align:middle"></a><a lang="fr" hreflang="fr" href="mesure-audience.html">Français</a></nav></header>
+<main>
+<h1>Website visit counter</h1>
+<p><em>Last updated: 1 January 2027</em></p>
+<p>This page is about the website eloe-software.github.io, not our apps. Each app has its own privacy policy, and this counter is not in them.</p>
+<h2>In short</h2>
+<p>We count visits to the website to see which pages are useful. No cookies are set, there are no ads, and we cannot tell who you are.</p>
+<h2>What is counted</h2>
+<ul><li>the page viewed, the day and the time;</li><li>the site you came from;</li><li>the browser, its language, the system and the screen width;</li><li>the country or region, estimated from the IP address.</li></ul>
+<p>Your IP address and browser type are used to avoid counting the same visit twice. They are kept in memory for 8 hours at most and are not stored.</p>
+<h2>Who handles it</h2>
+<p>The website is published by Eloe Consulting. Counting is done by <a href="https://www.goatcounter.com/privacy">GoatCounter</a>, whose servers are in Germany and Finland. We use these figures under our legitimate interest in knowing how much the website is visited. The privacy policy pages are not counted.</p>
+<h2>Opt out</h2>
+<p><button type="button" id="choix" hidden></button></p>
+<p id="etat" role="status"></p>
+<p>This choice is kept in this browser, on this device.</p>
+<h2>Contact</h2>
+<p>For any question: <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a>. You can also contact the French data protection authority, the CNIL (<a href="https://www.cnil.fr/en">cnil.fr</a>).</p>
+</main>
+<footer>Eloe Consulting · <a href="mailto:contact@eloe-consulting.net?subject=Formulaire%20de%20contact%20site%20eloe-software.github.io">contact@eloe-consulting.net</a></footer>
+<script>
+(function () {
+  var bouton = document.getElementById('choix'), etat = document.getElementById('etat')
+  function refuse() { return localStorage.getItem('skipgc') === 't' }
+  function affiche() {
+    bouton.textContent = refuse() ? "Count my visits again" : "Stop counting my visits"
+    etat.textContent = refuse() ? "Your visits are not counted." : "Your visits are counted."
+    bouton.hidden = false
+  }
+  bouton.addEventListener('click', function () {
+    if (refuse()) localStorage.removeItem('skipgc')
+    else localStorage.setItem('skipgc', 't')
+    affiche()
+  })
+  affiche()
+})()
+</script>
+</body>
+</html>
