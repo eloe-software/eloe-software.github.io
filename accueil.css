@@ -48,3 +48,8 @@ footer a { color: var(--ink); }
 @media (min-width: 46rem) { .cartes { grid-template-columns: 1fr 1fr; } .app:last-child:nth-child(odd) { grid-column: 1 / -1; } .app { align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 30rem) { header { padding: .7rem 0; } .brand img { width: 132px; height: auto; } .app { gap: .9rem; padding: .8rem; } .app img { width: 72px; height: 72px; } }
+
+/* Page sans bannière : mesure d'audience */
+main.texte { background: #fff; padding-top: clamp(1.2rem, 4vw, 2.6rem); }
+main.texte button { padding: .6rem 1.2rem; border: 0; border-radius: 1.4rem; background: var(--ink); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+main.texte a { color: var(--ink); }
