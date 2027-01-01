@@ -1,5 +1,8 @@
-/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes, Mission Dodo, Plume & Destin) : fond pastel, trait sombre arrondi façon livre de coloriage. */
-:root {
+/* Pages des jeux cosy (Ronron & Co, Ouaf & Co, Le Festin des Nuages, Taste of Time, Zébulo CP, Zébulo Contes, Lis-moi la lune, Mission Dodo, Plume & Destin) : fond pastel, trait sombre arrondi façon livre de coloriage. */
+/* Nunito (licence SIL OFL, fonts/Nunito-LICENSE.txt), hébergée ici pour ne rien demander à un autre site. */
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+/* --dehors : couleur du texte posé sur le fond, hors du cadre. */
+:root { --dehors: #3E2F40;
   --ink: #3E2F40; --ink-soft: #6E5C70; --paper: #FFF8F0; --edge: #3E2F40;
   --pink: #FF9EB5; --pink-soft: #FFE3EA; --lilac: #D9CCFF; --sky: #CDEBFF; --butter: #FFE7A8; --mint: #C8EEDB;
 }
@@ -15,15 +18,16 @@ body.zebulo-cp, body.zebulo-contes { --ink: #4A3348; --edge: #4A3348; --pink: #F
 html:has(body.zebulo-cp), html:has(body.zebulo-contes) { background-image: linear-gradient(160deg, #D9CDF2, #FFF1DC 55%, #B6E8D0); }
 body.plume-et-destin { --ink: #10292F; --edge: #10292F; --ink-soft: #48626A; --pink: #FF6B4A; --mint: #FFD9CC; }
 html:has(body.plume-et-destin) { background-image: linear-gradient(160deg, #A9C6CC, #E9EEEA 55%, #FFD2C2); }
+body.lis-moi-la-lune { --ink: #2B2540; --edge: #2A2463; --ink-soft: #6B6385; --pink: #F5C14B; --mint: #FBE9BD; --dehors: #FFF7E6; }
+html:has(body.lis-moi-la-lune) { background: #2A2463 linear-gradient(#0E1033, #2A2463) no-repeat; }
 body { margin: 0 auto; max-width: 52rem; padding: 0 1rem 2rem; font: 1.08rem/1.6 "Nunito", "Segoe UI", system-ui, sans-serif; }
-header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding: 1.2rem 0; }
-.brand { display: flex; gap: .7rem; align-items: center; color: var(--ink); font-weight: 800; font-size: 1.25rem; text-decoration: none; }
-.brand img { border-radius: 22%; border: 3px solid var(--edge); }
-.taste-of-time .brand img { border-radius: 50%; }
-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
-nav a { color: var(--ink-soft); text-decoration: none; font-weight: 600; }
-nav a:hover, nav a[aria-current] { color: var(--ink); }
-nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; text-underline-offset: .35em; }
+header { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: .8rem 0; }
+.retour, .langue { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--dehors); font-weight: 700; text-decoration: none; }
+.retour { gap: .6rem; }
+.retour::before { content: ""; width: .55rem; height: .55rem; margin-left: .2rem; border: solid currentColor; border-width: 0 0 3px 3px; transform: rotate(45deg); }
+.retour:hover, .langue:hover { text-decoration: underline; text-underline-offset: .3em; }
+.icone { border-radius: 22%; }
+:focus-visible { outline: 3px solid var(--dehors); outline-offset: 2px; }
 main { background: var(--paper); border: 4px solid var(--edge); border-radius: 1.6rem; padding: clamp(1.2rem, 4vw, 2.6rem); box-shadow: 0 .5rem 0 rgb(62 47 64 / .18); }
 h1 { margin-top: 0; line-height: 1.25; }
 h2 { margin: 1.8rem 0 .5rem; font-size: 1.25rem; }
@@ -33,6 +37,7 @@ h2::before { content: "🐾 "; font-size: .9em; }
 .zebulo-cp h2::before { content: "⭐ "; }
 .mission-dodo h2::before { content: "🚀 "; }
 .zebulo-contes h2::before { content: "📖 "; }
+.lis-moi-la-lune h2::before { content: "🌙 "; }
 .plume-et-destin h2::before { content: "🪶 "; }
 .plume-et-destin main a { color: #A8361B; }
 a { color: #B0447A; }
@@ -41,11 +46,41 @@ li { margin: .25rem 0; }
 li::marker { color: var(--pink); font-weight: 800; }
 .ateliers { columns: 2 14rem; column-gap: 2rem; }
 .feature { display: block; width: 100%; height: auto; border-radius: 1rem; border: 3px solid var(--edge); margin: 0 0 1.2rem; }
-.shots { display: flex; gap: .8rem; overflow-x: auto; margin: 0 0 1.2rem; padding-bottom: .3rem; }
-.shots img { flex: 1 1 0; min-width: 9.5rem; width: 0; height: auto; border-radius: 1rem; border: 3px solid var(--edge); }
-.lead { font-size: 1.3rem; font-weight: 800; margin: 0 0 .4rem; }
-.soon { display: inline-block; margin: 0 0 .6rem; padding: .2rem .9rem; border-radius: 1rem; border: 3px solid var(--edge); background: var(--mint); font-weight: 700; font-size: .95rem; }
-a.store { color: inherit; text-decoration: none; }
-a.store:hover, a.store:focus-visible { background: var(--edge); color: #fff; }
-footer { color: var(--ink-soft); text-align: center; padding: 1.5rem 0 0; font-size: .95rem; }
-footer a { color: var(--ink); }
+/* Haut de page : icône, nom, l'essentiel, puis le bouton. */
+.fiche { display: flex; gap: 1.2rem; align-items: center; }
+.fiche img { flex: none; width: clamp(76px, 20vw, 112px); height: auto; border-radius: 22%; }
+.taste-of-time .fiche img { border-radius: 50%; }
+.fiche h1 { margin: 0 0 .2rem; font-size: clamp(1.6rem, 6vw, 2.3rem); font-weight: 800; line-height: 1.15; }
+.lead { margin: 0; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+.infos { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0; padding: 0; list-style: none; }
+.infos li { margin: 0; padding: .2rem .8rem; border-radius: 1rem; background: var(--mint); font-size: .95rem; font-weight: 700; }
+.action { margin: 0 0 1.4rem; }
+.store { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .4rem 1.6rem; border-radius: 1.6rem; background: var(--edge); color: #fff; font-size: 1.1rem; font-weight: 800; text-decoration: none; }
+.plume-et-destin main a.store, main a.store { color: #fff; }
+.store:hover, .store:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+.soon { display: inline-block; margin: 0 0 1.4rem; padding: .4rem 1.1rem; border: 3px solid var(--edge); border-radius: 1.4rem; font-weight: 800; }
+/* Captures : on les fait glisser du doigt, et on les touche pour les voir en grand (captures.js). */
+.shots { display: flex; gap: .8rem; overflow-x: auto; margin: 0 0 1.2rem; padding-bottom: .4rem; scroll-snap-type: x proximity; }
+.shots a { flex: 1 0 9.5rem; scroll-snap-align: start; border-radius: 1rem; }
+.shots a:focus-visible { outline-offset: -3px; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 1rem; border: 3px solid var(--edge); }
+@media (min-width: 40rem) { .shots { overflow: visible; } .shots a { flex: 1 1 0; } .shots.paysage { display: grid; grid-template-columns: 1fr 1fr; } }
+@media (max-width: 39.99rem) { .shots { margin-right: calc(-1 * clamp(1.2rem, 4vw, 2.6rem)); padding-right: 1rem; } .shots a { flex: 0 0 58%; } .shots.paysage a { flex-basis: 84%; } .action .store { width: 100%; } }
+.vue { max-width: 100vw; max-height: 100vh; padding: 0; border: 0; background: none; text-align: center; cursor: zoom-out; }
+.vue::backdrop { background: rgb(0 0 0 / .85); }
+.vue img { display: block; max-width: 96vw; max-height: 84vh; margin: 0 auto .8rem; border-radius: .6rem; }
+.vue button { min-height: 2.75rem; padding: .3rem 1.6rem; border: 0; border-radius: 1.4rem; background: #fff; color: #17181f; font: inherit; font-weight: 800; cursor: pointer; }
+/* Suite de la visite */
+.autres { margin-top: 2rem; padding-top: .4rem; border-top: 3px solid var(--mint); }
+.autres h2 { margin-top: 1rem; }
+.autres h2::before { content: none !important; }
+.autres ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.3rem, 1fr)); gap: .5rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.autres li { margin: 0; }
+.autres a { display: flex; gap: .7rem; align-items: center; min-height: 3.5rem; padding: .25rem; border-radius: .9rem; color: var(--ink); font-weight: 700; line-height: 1.2; text-decoration: none; }
+.autres a:hover { background: var(--mint); }
+.autres img { flex: none; border-radius: 22%; }
+footer { color: var(--dehors); text-align: center; padding: 1.5rem 0 0; font-size: .95rem; }
+footer nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 1.4rem; }
+footer nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+footer p { margin: .2rem 0 0; }
+footer a { color: var(--dehors); }
