@@ -20,4 +20,6 @@ Ne plus lancer `tools/build_site.py` du dépôt de Lis-moi la lune vers ce site 
 
 ## Compteur de visites
 
+Le total affiché en pied de page vient aussi de GoatCounter (réglage « Allow adding visitor counts on your website »), avec jusqu'à 4 heures de retard.
+
 `compteur.js` compte les visites avec GoatCounter, sans cookie. Chaque nouvelle page d'application doit l'appeler avant `</body>` et avoir, en pied de page, le lien vers `mesure-audience.html` (ou `audience-measurement.html`). Il n'est volontairement pas sur les politiques de confidentialité, que les applications ouvrent.
